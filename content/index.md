@@ -1,7 +1,7 @@
-# $ whoami
 
 ```bash
-> maril
+$ whoami
+maril
 ```
 
 <img style="height:150px; border-radius: 50%;" src="https://avatars.githubusercontent.com/u/87289638?v=4" />
@@ -21,10 +21,10 @@
 ---
 # SNS/identifier
 
+- email: contact@maril.blue
 - GitHub https://github.com/marukun712
 - Twitter(旧X) https://x.com/chihayanon445
 - atproto did:plc:hbpzfim6uqz522avxupaud5y
-- ActivityPub @maril@mstdn.schoolidol.club
 - Discord maril_445
 
 ---
@@ -34,7 +34,7 @@ ATProtocol, DIDまわりがメイン
 
 <img style="height:150px" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/at-protocol-kawaii.png" />
 
-![My Skills](https://skillicons.dev/icons?i=ts,py,go,rust,nix,html,css,deno,bun,nodejs,solidjs,threejs)
+![My Skills](https://skillicons.dev/icons?i=ts,go,nix,py,rust,html,css,bun,solidjs,threejs,k8s,ansible,terraform)
 
 ---
 # Projects
