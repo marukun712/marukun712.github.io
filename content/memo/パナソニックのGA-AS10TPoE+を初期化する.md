@@ -21,12 +21,12 @@ https://github.com/dPro-Software/PanasonicEasyIPsetupCore/blob/master/Protocol.r
 Claudeに仕様書、送信側MAC、IPアドレスを渡し、ペイロードを書かせた。
 
 socatで投げてみる
-```
+```bash
 sudo socat -u FILE:pana.bin UDP4-SENDTO:255.255.255.255:10670,broadcast,sourceport=10669,so-bindtodevice=enp4s0
 ```
 
 帰ってきた！
-```
+```bash
 sudo tcpdump -ni enp4s0 -X 'udp port 10669 or udp port 10670'
 20:00:36.804016 IP 192.168.1.1.10669 > 255.255.255.255.10670: UDP, length 94
 省略...
