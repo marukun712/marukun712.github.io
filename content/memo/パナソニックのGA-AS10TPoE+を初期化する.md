@@ -1,6 +1,7 @@
 PoE+が出せる小さめのスイッチが欲しかったので、パナソニックのGA-AS10TPoE+をヤフオクで落とした。
 
 いざ初期化の方法を調べてみると、IPを確認したり設定するにはZEQUO assist Plusというアプリケーションがいるらしい。
+
 https://panasonic.co.jp/ew/pewnw/product/appli/z_assist.html
 
 しかし、このアプリケーションはWindowsのみ対応であるし、ダウンロード時にいろいろな個人情報を要求されてとても面倒。
@@ -12,6 +13,7 @@ https://panasonic.co.jp/ew/pewnw/product/appli/z_assist.html
 気になったのでClaudeに聞いてみると、パナソニックのネットワークカメラはEasy IPという独自プロトコルで設定できるらしく、Easy IPはGitHubに解析実装がいくつかあるとのこと。
 
 ググってみたら、仕様まとめのようなものがあった。
+
 https://github.com/dPro-Software/PanasonicEasyIPsetupCore/blob/master/Protocol.rtf
 
 255.255.255.255:10670にUDPパケットをブロードキャストすると自分のIPを教えてくれるらしい。
